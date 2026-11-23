@@ -1,0 +1,216 @@
+:root {
+  --palette-background: #222831;
+  --palette-surface: #393e46;
+  --palette-secondary: #948979;
+  --palette-text: #dfd0b8;
+  --palette-accent: #dfd0b8;
+
+  --subtle-surface: color-mix(in srgb, var(--palette-surface) 54%, var(--palette-background));
+  --raised-surface: color-mix(in srgb, var(--palette-surface) 86%, var(--palette-secondary));
+  --muted-border: color-mix(in srgb, var(--palette-secondary) 60%, var(--palette-surface));
+  --soft-secondary: color-mix(in srgb, var(--palette-secondary) 72%, var(--palette-text));
+  --muted-text: color-mix(in srgb, var(--palette-text) 57%, var(--palette-secondary));
+  --bright-text: color-mix(in srgb, var(--palette-text) 84%, white);
+  --canvas-light: color-mix(in srgb, var(--palette-background) 81%, var(--palette-surface));
+  --canvas-mid: color-mix(in srgb, var(--palette-background) 94%, var(--palette-surface));
+  --canvas-grid: color-mix(in srgb, var(--palette-background) 53%, var(--palette-secondary));
+  --accent-highlight: color-mix(in srgb, var(--palette-accent) 23%, transparent);
+  --accent-glow: color-mix(in srgb, var(--palette-accent) 12%, transparent);
+  --selection-color: color-mix(in srgb, var(--palette-secondary) 36%, transparent);
+  --selection-outline: color-mix(in srgb, var(--palette-secondary) 29%, transparent);
+  --surface-overlay: color-mix(in srgb, var(--palette-surface) 52%, transparent);
+  --background-overlay: color-mix(in srgb, var(--palette-background) 43%, transparent);
+  --shadow: color-mix(in srgb, var(--palette-background) 38%, transparent);
+  --shadow-heavy: color-mix(in srgb, var(--palette-background) 73%, transparent);
+
+  --page: var(--palette-background);
+  --chrome: var(--palette-background);
+  --editor: var(--palette-background);
+  --canvas: var(--palette-background);
+  --brand-ink: var(--palette-background);
+  --primary-ink: var(--palette-background);
+  --minimap-fill: var(--palette-background);
+  --node-accent-fill: var(--palette-background);
+  --node-success-fill: var(--palette-background);
+  --edge-marker-fill: var(--palette-background);
+  --edge-label-text: var(--palette-background);
+  --edge-label-warning-text: var(--palette-background);
+  --mode-insert-text: var(--palette-background);
+  --mode-visual-text: var(--palette-background);
+
+  --border: var(--palette-surface);
+  --button-fill: var(--palette-surface);
+  --editor-line-active: var(--palette-surface);
+  --completion-fill: var(--palette-surface);
+  --key-fill: var(--palette-surface);
+  --canvas-control-fill: var(--palette-surface);
+  --error-fill: var(--palette-surface);
+  --node-neutral-fill: var(--palette-surface);
+  --node-warning-fill: var(--palette-surface);
+
+  --fg: var(--palette-text);
+  --accent: var(--palette-accent);
+  --success: var(--palette-accent);
+  --brand-border: var(--palette-accent);
+  --brand-fill: var(--palette-accent);
+  --primary-fill: var(--palette-accent);
+  --primary-border: var(--palette-accent);
+  --file-icon: var(--palette-accent);
+  --switch-on-border: var(--palette-accent);
+  --editor-text: var(--palette-text);
+  --vim-cursor-fill: var(--palette-accent);
+  --completion-text: var(--palette-text);
+  --shortcut-text: var(--palette-text);
+  --key-text: var(--palette-text);
+  --canvas-hint-icon: var(--palette-accent);
+  --canvas-empty-title: var(--palette-text);
+  --minimap-node-accent: var(--palette-accent);
+  --minimap-node-success: var(--palette-accent);
+  --node-neutral-icon: var(--palette-accent);
+  --node-accent-stroke: var(--palette-accent);
+  --node-success-stroke: var(--palette-accent);
+  --node-success-icon: var(--palette-accent);
+  --node-warning-icon: var(--palette-accent);
+  --node-section-text: var(--palette-text);
+  --node-diamond-stroke: var(--palette-accent);
+  --node-group-text: var(--palette-text);
+  --node-handle-fill: var(--palette-accent);
+  --edge-stroke: var(--palette-accent);
+  --edge-label-fill: var(--palette-accent);
+  --mode-normal-text: var(--palette-accent);
+  --mode-insert-fill: var(--palette-accent);
+  --syntax-direction: var(--palette-accent);
+  --syntax-string: var(--palette-accent);
+
+  --muted: var(--muted-text);
+  --warning: var(--muted-text);
+  --switch-off-thumb: var(--muted-text);
+  --pending: var(--muted-text);
+  --editor-line-number: var(--muted-text);
+  --completion-detail: var(--muted-text);
+  --canvas-hint: var(--muted-text);
+  --syntax-comment: var(--muted-text);
+  --syntax-punctuation: var(--muted-text);
+
+  --brand-dot: var(--palette-secondary);
+  --button-hover-border: var(--palette-secondary);
+  --file-indicator: var(--palette-secondary);
+  --switch-border: var(--palette-secondary);
+  --switch-on-fill: var(--palette-secondary);
+  --vim-cursor-outline: var(--palette-secondary);
+  --minimap-node-neutral: var(--palette-secondary);
+  --minimap-node-warning: var(--palette-secondary);
+  --error-border: var(--palette-secondary);
+  --node-neutral-stroke: var(--palette-secondary);
+  --node-warning-stroke: var(--palette-secondary);
+  --node-group-stroke: var(--palette-secondary);
+  --edge-stroke-warning: var(--palette-secondary);
+  --status-separator: var(--palette-secondary);
+
+  --brand-highlight: var(--accent-highlight);
+
+  --brand-shadow: var(--accent-glow);
+  --status-glow: var(--accent-glow);
+  --key-highlight: var(--accent-glow);
+  --node-highlight: var(--accent-glow);
+
+  --button-border: var(--muted-border);
+  --scroll-thumb: var(--muted-border);
+  --completion-border: var(--muted-border);
+  --key-border: var(--muted-border);
+  --minimap-border: var(--muted-border);
+  --minimap-mask-stroke: var(--muted-border);
+  --canvas-control-border: var(--muted-border);
+  --status-border: var(--muted-border);
+
+  --button-hover-fill: var(--raised-surface);
+  --switch-off-fill: var(--raised-surface);
+  --completion-selected-fill: var(--raised-surface);
+  --canvas-control-hover: var(--raised-surface);
+  --node-diamond-fill: var(--raised-surface);
+  --mode-normal-fill: var(--raised-surface);
+
+  --primary-hover-fill: color-mix(in srgb, var(--palette-accent) 84%, white);
+  --primary-hover-border: var(--primary-hover-fill);
+  --bright: var(--bright-text);
+  --editor-line-number-active: var(--bright-text);
+  --editor-caret: var(--bright-text);
+  --editor-cursor: var(--bright-text);
+  --error-text: var(--bright-text);
+  --node-text: var(--bright-text);
+  --syntax-keyword: color-mix(in srgb, var(--palette-accent) 84%, white);
+  --syntax-identifier: var(--bright-text);
+
+  --toolbar-fill: var(--subtle-surface);
+  --editor-gutter-active: var(--subtle-surface);
+
+  --editor-selection: var(--selection-color);
+
+  --completion-shadow: var(--shadow-heavy);
+  --error-shadow: var(--shadow-heavy);
+
+  --canvas-center: var(--canvas-light);
+
+  --canvas-middle: var(--canvas-mid);
+
+  --canvas-dots: var(--canvas-grid);
+
+  --minimap-shadow: var(--shadow);
+  --canvas-control-shadow: var(--shadow);
+  --node-shadow: var(--shadow);
+  --node-hover-shadow: var(--shadow);
+
+  --minimap-mask: var(--background-overlay);
+
+  --node-hover-outline: var(--selection-outline);
+  --node-section-border: var(--selection-outline);
+
+  --node-group-fill: var(--surface-overlay);
+
+  --mode-visual-fill: var(--soft-secondary);
+  --syntax-operator: var(--soft-secondary);
+  --syntax-number: var(--soft-secondary);
+
+  --favicon: favicon.svg;
+}
+
+:root[data-theme="midnight-teal"] {
+  --palette-background: #101c1f;
+  --palette-surface: #1b2c30;
+  --palette-text: #e4f3ef;
+  --palette-accent: #63dcc5;
+  --palette-secondary: #f0aa94;
+}
+
+:root[data-theme="graphite-amber"] {
+  --palette-background: #191817;
+  --palette-surface: #292622;
+  --palette-text: #f6eddf;
+  --palette-accent: #f5b963;
+  --palette-secondary: #c4afeb;
+}
+
+:root[data-theme="plum-rose"] {
+  --palette-background: #201723;
+  --palette-surface: #31233a;
+  --palette-text: #f4e9f3;
+  --palette-accent: #f0a9cc;
+  --palette-secondary: #b2b9fa;
+}
+
+:root[data-theme="navy-ice"] {
+  --palette-background: #111a2b;
+  --palette-surface: #1e2a40;
+  --palette-text: #e9f0fc;
+  --palette-accent: #91b7ff;
+  --palette-secondary: #f7bb90;
+}
+
+:root:is([data-theme="midnight-teal"], [data-theme="graphite-amber"], [data-theme="plum-rose"], [data-theme="navy-ice"]) {
+  --warning: var(--palette-secondary);
+  --node-neutral-stroke: color-mix(in srgb, var(--palette-accent) 50%, var(--palette-surface));
+  --node-warning-icon: var(--palette-secondary);
+  --syntax-comment: var(--muted-text);
+  --syntax-keyword: var(--palette-accent);
+  --syntax-string: var(--palette-secondary);
+}

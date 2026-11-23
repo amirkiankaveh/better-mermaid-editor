@@ -1,0 +1,23 @@
+@import '@fontsource-variable/instrument-sans';
+@import '@fontsource-variable/jetbrains-mono';
+@import './themes/palettes.css';
+@import './themes/violet.css';
+
+:root {
+  font-family: 'Instrument Sans Variable', sans-serif;
+  font-synthesis: none;
+  color: var(--fg);
+  background: var(--page);
+  color-scheme: dark;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --mono: 'JetBrains Mono Variable', monospace;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { width: 100%; height: 100%; }
+body { margin: 0; }
+button { font: inherit; color: inherit; }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+button:disabled { opacity: .44; cursor: default; }
+button:not(:disabled) { cursor: pointer; }

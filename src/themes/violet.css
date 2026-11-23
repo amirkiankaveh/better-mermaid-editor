@@ -1,0 +1,144 @@
+:root[data-theme="violet"] {
+  /* Workspace */
+  --page: #0f1013;
+  --chrome: #101114;
+  --editor: #131419;
+  --canvas: #101115;
+  --border: #292a33;
+  --fg: #f1eef5;
+  --muted: #b3acbe;
+  --accent: #b38af3;
+  --success: #9bebb3;
+  --warning: #f3a0aa;
+
+  /* Toolbar and controls */
+  --brand-dot: #c19df5;
+  --brand-border: #c59dfa;
+  --brand-fill: #a879ef;
+  --brand-ink: #180f25;
+  --brand-highlight: #ebd6ff4d;
+  --brand-shadow: #ae72ec16;
+  --button-border: #585569;
+  --button-fill: #15151c;
+  --button-hover-fill: #23212e;
+  --button-hover-border: #8a79a5;
+  --primary-fill: #b288f3;
+  --primary-border: #c69ff8;
+  --primary-ink: #160c25;
+  --primary-hover-fill: #c4a1ff;
+  --primary-hover-border: #d4baff;
+  --toolbar-fill: #121318;
+  --file-icon: #bd95fa;
+  --file-indicator: #af83ef;
+  --switch-border: #555065;
+  --switch-off-fill: #322d40;
+  --switch-off-thumb: #d6cedf;
+  --switch-on-border: #b995f4;
+  --switch-on-fill: #a87bee;
+  --bright: #fff;
+  --pending: #cfb8fb;
+  --status-glow: #8ef3af39;
+
+  /* Editor */
+  --editor-text: #f0eaf6;
+  --scroll-thumb: #494057;
+  --editor-line-number: #9790a2;
+  --editor-gutter-active: #1d1b26;
+  --editor-line-number-active: #e1d8ef;
+  --editor-line-active: #2d2541;
+  --editor-selection: #68499985;
+  --editor-caret: #e5c5ff;
+  --editor-cursor: #e8ccff;
+  --vim-cursor-fill: #c29df9;
+  --vim-cursor-outline: #a67bdc;
+  --completion-fill: #1e1a2a;
+  --completion-border: #524364;
+  --completion-shadow: #08070d99;
+  --completion-text: #f3eafd;
+  --completion-selected-fill: #4c356a;
+  --completion-detail: #c5acd9;
+  --shortcut-text: #e8e4ee;
+  --key-border: #565163;
+  --key-fill: #22212a;
+  --key-highlight: #ffffff0e;
+  --key-text: #eee8f8;
+
+  /* Canvas */
+  --canvas-center: #17141d;
+  --canvas-middle: #121216;
+  --canvas-dots: #514758;
+  --canvas-hint: #c7bfce;
+  --canvas-hint-icon: #e7d8f4;
+  --canvas-empty-title: #eee7f6;
+  --minimap-fill: #14131a;
+  --minimap-border: #494354;
+  --minimap-shadow: #08070c80;
+  --minimap-mask-stroke: #6c5980;
+  --minimap-mask: #10101866;
+  --minimap-node-neutral: #ad9dc6;
+  --minimap-node-accent: #bf94fc;
+  --minimap-node-success: #94eab1;
+  --minimap-node-warning: #f29ba6;
+  --canvas-control-border: #514a5e;
+  --canvas-control-fill: #15141b;
+  --canvas-control-shadow: #07060b82;
+  --canvas-control-hover: #2a2237;
+  --error-border: #865560;
+  --error-fill: #271b24;
+  --error-shadow: #0c090d8c;
+  --error-text: #f4c3c9;
+
+  /* Nodes and edges */
+  --node-neutral-fill: #211f2b;
+  --node-neutral-stroke: #ada0c9;
+  --node-neutral-icon: #bc94fb;
+  --node-text: #f7f1fc;
+  --node-accent-fill: #17121f;
+  --node-accent-stroke: #bd93fa;
+  --node-success-fill: #121b1a;
+  --node-success-stroke: #98e9ae;
+  --node-success-icon: #9cf0b4;
+  --node-warning-fill: #30222b;
+  --node-warning-stroke: #ee9ca8;
+  --node-warning-icon: #f5a3ad;
+  --node-shadow: #0a071066;
+  --node-highlight: #d9c1ff09;
+  --node-hover-outline: #b084fa33;
+  --node-hover-shadow: #9764df30;
+  --node-section-border: #aa94ce4f;
+  --node-section-text: #e5daee;
+  --node-diamond-fill: #30204a;
+  --node-diamond-stroke: #bd89fb;
+  --node-group-fill: #2a21345c;
+  --node-group-stroke: #776487;
+  --node-group-text: #e8d7f4;
+  --node-handle-fill: #f0e3ff;
+  --edge-stroke: #c9b0f0;
+  --edge-stroke-warning: #f29ba6;
+  --edge-marker-fill: #111017;
+  --edge-label-fill: #c5a7f0;
+  --edge-label-text: #1c1129;
+  --edge-label-warning-text: #30121d;
+
+  /* Status bar */
+  --mode-normal-fill: #392454;
+  --mode-normal-text: #ceaafa;
+  --mode-insert-fill: #23392f;
+  --mode-insert-text: #b0f4c7;
+  --mode-visual-fill: #4d365c;
+  --mode-visual-text: #f2c9ff;
+  --status-separator: #8a8195;
+  --status-border: #3b3446;
+
+  /* Syntax highlighting */
+  --syntax-keyword: #c39afd;
+  --syntax-direction: #efe7ff;
+  --syntax-comment: #8cceaa;
+  --syntax-string: #f5a8a2;
+  --syntax-operator: #be9aea;
+  --syntax-punctuation: #b8adc9;
+  --syntax-identifier: #ede7f7;
+  --syntax-number: #ffc998;
+
+  --favicon: favicon-violet.svg;
+}
