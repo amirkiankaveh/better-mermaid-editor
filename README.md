@@ -15,19 +15,22 @@ Open the local URL printed by Vite. Run `bun run build` to build the app and `bu
 
 ## Deploy with Coolify
 
-Create a Git-based application in Coolify from this repository and select the `main` branch. Set the **Build Pack** to **Docker Compose**, the **Base Directory** to `/`, and the **Docker Compose Location** to `/compose.yaml`.
+Create a Git-based application in Coolify from this repository and select the `main` branch. Use these settings. [Coolify Dockerfile guide](https://coolify.io/docs/applications/builds/dockerfile)
 
-Load the Compose file and add a domain for the `app` service. For example, enter `https://mermaid.example.com:8080`. The suffix tells Coolify to route to the container's internal port. Visit `https://mermaid.example.com` after deploying. [Coolify Docker Compose guide](https://coolify.io/docs/applications/builds/docker-compose)
+| Setting | Value |
+| --- | --- |
+| Build Pack | Dockerfile |
+| Base Directory | `/` |
+| Dockerfile Location | `/Dockerfile` |
+| Ports Exposes | `80` |
+| Ports Mappings | Leave empty |
+| Domain | `https://mermaid.example.com` |
 
-The image builds the frontend and serves it with Nginx. Compose checks `/healthz`. The app requires no environment variables or persistent volumes.
+If the app is already deployed as a Docker Compose resource, set the domain for service `app` to `https://mermaid.example.com` with internal port `80` and redeploy. [Coolify Docker Compose guide](https://coolify.io/docs/applications/builds/docker-compose)
 
-To test the same container locally, run:
+The Dockerfile builds the frontend into `dist` and copies it into Nginx. Coolify’s proxy handles HTTPS and forwards requests to internal port `80`. The app requires no environment variables or persistent volumes. After deploying, visit your domain’s `/healthz` endpoint for a `200` response with `ok`.
 
-```bash
-docker compose run --build --rm -p 127.0.0.1:8080:8080 app
-```
-
-Open `http://127.0.0.1:8080`.
+With a proxied Cloudflare wildcard record, point the record at the VPS running the app. Cloudflare’s **Full (strict)** mode requires the Coolify proxy to serve a valid certificate for the app hostname. If you see error `526`, check the certificate on the Coolify proxy. [Cloudflare Full (strict) guide](https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/full-strict/)
 
 ## Write and edit diagrams
 
