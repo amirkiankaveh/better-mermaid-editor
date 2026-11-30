@@ -1,0 +1,14 @@
+.git
+.agents
+.codex
+.aws
+node_modules
+dist
+dist-ssr
+coverage
+logs
+*.log
+.env
+.env.*
+*.local
+.DS_Store

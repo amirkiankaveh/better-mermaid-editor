@@ -13,6 +13,22 @@ bun run dev
 
 Open the local URL printed by Vite. Run `bun run build` to build the app and `bun run preview` to serve that build locally. Run `bun run lint` to check the code.
 
+## Deploy with Coolify
+
+Create a Git-based application in Coolify from this repository and select the `main` branch. Set the **Build Pack** to **Docker Compose**, the **Base Directory** to `/`, and the **Docker Compose Location** to `/compose.yaml`.
+
+Load the Compose file and add a domain for the `app` service. For example, enter `https://mermaid.example.com:8080`. The suffix tells Coolify to route to the container's internal port. Visit `https://mermaid.example.com` after deploying. [Coolify Docker Compose guide](https://coolify.io/docs/applications/builds/docker-compose)
+
+The image builds the frontend and serves it with Nginx. Compose checks `/healthz`. The app requires no environment variables or persistent volumes.
+
+To test the same container locally, run:
+
+```bash
+docker compose run --build --rm -p 127.0.0.1:8080:8080 app
+```
+
+Open `http://127.0.0.1:8080`.
+
 ## Write and edit diagrams
 
 The first visit opens an example pull request workflow. Edit that example or replace it with your own Mermaid source. To open an existing `.mmd` file, paste its text into the editor.
